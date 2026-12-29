@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    direction: rtl;
+  }
+  body {
+    font-family: var(--font-cairo), system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Ensure 48px minimum touch targets on primary interactive controls for low-end Android phones */
+.btn-touch {
+  min-height: 48px;
+}
